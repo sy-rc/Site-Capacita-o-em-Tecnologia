@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Capacitação em Tecnologia</title>
+    <script src="../js/tema.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+            <a class="navbar-brand"  style="font-weight: 600;">Capacitação em Tecnologia</a>
+             <!--Adicionando Botão-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span style="font-size: 1.5rem;">▼</span></button>
+             <!--Itens do Menu-->
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">🏠 Página Inicial</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class=nav-link href="/pages/sobre.html">📖 Sobre o Projeto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a  class="nav-link" href="/pages/equipe.html">👨‍💻 Equipe</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/metodologia.html">🧩 Metodologia</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/resultados.html">📊Resultados</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pages/games.html">👾 Mini Games</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link" href="/pages/quiz.html">❓ Quiz</a>
+                    </li>
+                    
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/contato.html">📧 Contato</a>
+                    </li>
+
+
+                </ul>
+             </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-quiz">
+            <h1>🧩 Quiz de Programação</h1>
+            <p>Teste seus conhecimentos e veja se você já pensa como um programador!</p>
+        </section>
+
+        <div class="quiz-container">
+            <div id="tela-inicial" class="tela-quiz ativa">
+                <h2>Pronto para o desafio?</h2>
+                <p>5 perguntas sobre programação e lógica</p>
+                <button class="botao-quiz-iniciar" onclick="iniciarQuiz()">🎯 Começar Quiz</button>
+            </div>
+
+            <div id="tela-perguntas" class="tela-quiz">
+                <div class="cabecalho-quiz">
+                    <span class="contador">Pergunta <span id="numero-pergunta">1</span>/5</span>
+                    <div class="barra-progresso">
+                        <div class="progresso" id="barra-progresso"></div>
+                    </div>
+                </div>
+                
+                <h3 id="pergunta-texto">Qual é a função principal de uma variável em programação?</h3>
+                
+                <div class="opcoes-quiz" id="opcoes-container">
+                    <!-- Opções serão inseridas pelo JavaScript -->
+                </div>
+                
+                <button class="botao-proximo" onclick="proximaPergunta()" id="botao-proximo">⏭️ Próxima</button>
+            </div>
+
+            <div id="tela-resultado" class="tela-quiz">
+                <h2>🎉 Quiz Concluído!</h2>
+                <div class="pontuacao" id="pontuacao-texto">Você acertou 3 de 5 perguntas!</div>
+                <div class="mensagem-resultado" id="mensagem-resultado"></div>
+                <button class="botao-reiniciar" onclick="reiniciarQuiz()">🔄 Fazer Novamente</button>
+            </div>
+        </div>
+    </main>
+
+       <!--Bootstrap js-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+       <!--Para mudar o tema-->
+       <script src="../js/tema.js"></script>
+       
+       <!--Chuva de bloquinhos do scratch-->
+        <script src="../js/chuvinha.js"></script>
+
+        <!--Gatinho seguindo o cursor-->
+        <script src="../js/gatinho.js"></script>
+
+        <!--Para o Quiz-->
+        <script src="../js/quiz.js"></script>
+
+    <footer class="footer-custom">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

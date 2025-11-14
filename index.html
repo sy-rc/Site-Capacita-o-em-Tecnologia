@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitação em Tecnologia</title>
+    <script src="./js/tema.js"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <!--Bootstrap css-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>   
+
+                <!-- BOTÃO FLUTUANTE NO LADO ESQUERDO -->
+        <div class="controle-tema-flutuante">
+            <button id="botao-tema" class="botao-tema-flutuante" title="Alternar entre tema claro e escuro">
+                <span class="icone-tema">🌙</span>
+            </button>
+        </div>
+        <!--Novo estilo de Nav, para ficar responsivo -->
+         <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+            <a class="navbar-brand"  style="color:var(--roxo); font-weight: 600;">Capacitação em Tecnologia</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span style="color: var(--roxo); font-size: 1.5rem;">▼</span></button>
+             <!--Itens do Menu-->
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html" style="color: var(--roxo);">🏠 Página Inicial</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class=nav-link href="/pages/sobre.html" style="color: var(--roxo);">📖 Sobre o Projeto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a  class="nav-link" href="/pages/equipe.html" style="color: var(--roxo);">👨‍💻 Equipe</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/metodologia.html" style="color: var(--roxo);">🧩 Metodologia</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/resultados.html" style="color: var(--roxo);">📊Resultados</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pages/games.html" style="color: var(--roxo);">👾 Mini Games</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link" href="/pages/quiz.html" style="color: var(--roxo);">❓ Quiz</a>
+                    </li>
+                    
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/contato.html" style="color: var(--roxo);">📧 Contato</a>
+                    </li>
+
+
+                </ul>
+             </div>
+            </div>
+        </nav>
+    </header>
+
+        <main>
+
+            <section class="hero-introducao">
+
+             <h2>Introdução a Lógica de Programação e Caminhos de Aprendizagem para Jovens do Ensino Fundamental</h2>
+             <p>Quando falamos em preparar cidadãos críticos e criativos, é necessário mais do que simplesmente introduzir dispositivos tecnológicos nas salas de aula. A formação dos professores é crucial nesse processo. Eles precisam não só saber usar as ferramentas, mas também entender como elas podem ser aplicadas pedagogicamente para fomentar o pensamento crítico e a colaboração. Além disso, a inserção de práticas pedagógicas inovadoras deve ser acompanhada de uma reflexão sobre ética digital, segurança online e como lidar com a abundância de informações disponíveis na internet. No contexto educacional, a lógica de programação é fundamental para o desenvolvimento de habilidades como análise, resolução de problemas e pensamento crítico.
+                O Scratch é uma plataforma de programação visual desenvolvida pelo MIT, que permite aos estudantes criar histórias interativas, jogos e animações de forma simples e intuitiva. Essa ferramenta tem ganhado destaque em várias escolas ao redor do mundo, especialmente por sua capacidade de introduzir conceitos de lógica, resolução de problemas e criatividade de forma acessível, sem exigir grandes recursos tecnológicos. No contexto da educação pública, onde muitas vezes o acesso a ferramentas digitais avançadas é limitado, o Scratch se torna uma alternativa valiosa. Ele não só permite que os alunos experimentem o mundo da programação e da computação, mas também desenvolvem habilidades essenciais para o século XXI, como o pensamento crítico, a colaboração e a comunicação. Ao usar o Scratch, os estudantes podem criar projetos interativos e explorar a lógica por trás da programação, tudo isso sem a necessidade de um hardware de alto desempenho.
+            </p>
+            </section>
+            <hr>
+             <!-- Carrossel de Fotos dos Alunos -->
+                    <section class="carrossel-alunos">
+                        <div class="container-carrossel">
+                            <h3>Nossos Alunos em Ação</h3>
+                            
+                            <div id="carrosselAlunos" class="carousel slide" data-bs-ride="carousel">
+                                <!-- Indicadores -->
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="0" class="active"></button>
+                                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="1"></button>
+                                    <button type="button" data-bs-target="#carrosselAlunos" data-bs-slide-to="2"></button>
+                                    <!-- Adicione mais botões conforme o número de fotos -->
+                                </div>
+                                
+                                <!-- Slides -->
+                                <div class="carousel-inner">
+                                    <!-- Foto 1 -->
+                                    <div class="carousel-item active">
+                                        <img src="/img/todos.jpeg" class="d-block w-100" alt="Alunos participando da capacitação">
+                                        <div class="carousel-caption">
+                                            <p>Alunos da Escola Estadual Cacilda Braule Pinto</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Foto 2 -->
+                                    <div class="carousel-item">
+                                        <img src="/img/alunos2.jpeg" class="d-block w-120" alt="Alunos programando no Scratch">
+                                        <div class="carousel-caption">
+                                            <p>Momento de aprendizado e descoberta</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Foto 3 -->
+                                    <div class="carousel-item">
+                                        <img src="/img/apresnt.png" class="d-block w-120" alt="Atividade em grupo">
+                                        <div class="carousel-caption">
+                                            <p>Momento da Apresentação</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Adicione mais fotos conforme necessário -->
+                                </div>
+                                
+                                <!-- Controles -->
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselAlunos" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                    <span class="visually-hidden">Anterior</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carrosselAlunos" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                    <span class="visually-hidden">Próximo</span>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                    <hr>
+
+              <!-- Blocos animados e com som -->
+                <section class="blocos-interativos">
+                    <h2>Conheça os Blocos do Scratch!</h2>
+                    <p>Clique nos blocos para ver a animação - assim como as crianças vão aprender!</p>
+                    
+                    <div class="container-blocos">
+                        <!-- Bloco movimento -->
+                        <div class="bloco-scratch" data-categoria="movimento" data-som="pop">
+                            <div class="bloco-topo"></div>
+                            <div class="bloco-conteudo">
+                                <span class="bloco-icone">↻</span>
+                                <span class="bloco-texto">mover 10 passos</span>
+                            </div>
+                            <div class="bloco-base"></div>
+                        </div>
+
+                        <!-- Bloco controle -->
+                         <div class="bloco-scratch" data-categoria="controle" data-som="click">
+                            <div class="bloco-topo"></div>
+                            <div class="bloco-conteudo">
+                                <span class="bloco-icone">⌛</span>
+                                <span class="bloco-texto">esperar 1 segundo</span>
+                            </div>
+                            <div class="bloco-base"></div>
+                        </div>
+
+                        <!-- Bloco Aparência -->
+                         <div class="bloco-scratch" data-categoria="aparencia" data-som="whistle">
+                            <div class="bloco-topo"></div>
+                            <div class="bloco-conteudo">
+                                <span class="bloco-icone">✨</span>
+                                <span class="bloco-texto">dizer Olá!</span>
+                            </div>
+                            <div class="bloco-base"></div>
+                        </div>
+
+                        <!-- Bloco Som -->
+                         <div class="bloco-scratch" data-categoria="som" data-som="bell">
+                            <div class="bloco-topo"></div>
+                            <div class="bloco-conteudo">
+                                <span class="bloco-icone">🔊</span>
+                                <span class="bloco-texto">tocar som miado</span>
+                            </div>
+                            <div class="bloco-base"></div>
+                        </div>
+
+                        <!-- Bloco Evento -->
+                    <div class="bloco-scratch" data-categoria="eventos" data-som="beep">
+                        <div class="bloco-topo"></div>
+                        <div class="bloco-conteudo">
+                            <span class="bloco-icone">🚩</span>
+                            <span class="bloco-texto">quando clicar em verde</span>
+                        </div>
+                        <div class="bloco-base"></div>
+                    </div>
+
+                    <!-- Bloco  Operadores -->
+                    <div class="bloco-scratch" data-categoria="operadores" data-som="boop">
+                        <div class="bloco-topo"></div>
+                        <div class="bloco-conteudo">
+                            <span class="bloco-icone">➕</span>
+                            <span class="bloco-texto">somar números</span>
+                        </div>
+                        <div class="bloco-base"></div>
+                    </div>
+                    </div>
+                </section>
+
+             <h2>Por Que Escolhemos o Scratch?</h2>
+             <p>O Scratch não é apenas uma ferramenta - é uma linguagem de empoderamento. Através de seus blocos visuais, eliminamos a barreira da sintaxe complexa e focamos no que realmente importa: <strong>desenvolver o raciocínio lógico</strong>, a <strong>criatividade</strong> e a <strong>capacidade de resolver problemas</strong>. É o primeiro passo para uma jornada que pode transformar curiosidade em carreira.
+              </p>
+              <hr>
+
+             <section>
+             <figure>
+             <img src="./img/conceito.png"  width="750" height="250">
+             </figure>
+             </section> 
+        </main>
+
+        <!--Bootstrap js-->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script src="../js/tema.js"></script>
+
+        <script src="./js/bloquinhos.js"></script>
+        <script src="./js/chuvinha.js"></script>
+        <script src="./js/gatinho.js"></script>
+
+
+
+        <footer class="footer-custom">
+             <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+        </footer>
+    
+</body>
+</html>

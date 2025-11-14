@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games - Capacitação em Tecnologia</title>
+    <script src="../js/tema.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+     <!--Bootstrap css-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+            <a class="navbar-brand"  style="font-weight: 600;">Capacitação em Tecnologia</a>
+             <!--Adicionando Botão-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span style="font-size: 1.5rem;">▼</span></button>
+             <!--Itens do Menu-->
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">🏠 Página Inicial</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class=nav-link href="/pages/sobre.html">📖 Sobre o Projeto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a  class="nav-link" href="/pages/equipe.html">👨‍💻 Equipe</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/metodologia.html">🧩 Metodologia</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/resultados.html">📊Resultados</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pages/games.html">👾 Mini Games</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/pages/quiz.html">❓ Quiz</a>
+                    </li>
+                    
+                     <li class="nav-item">
+                        <a  class="nav-link" href="/pages/contato.html">📧 Contato</a>
+                    </li>
+
+                </ul>
+             </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+      
+            <!-- HERO SECTION -->
+            <section class="hero-mini-games">
+                <h1>🎮 Jogos Criados Pelos Alunos</h1>
+                <p>Teste os jogos e se divirta!</p>
+            </section>
+
+            <!-- CONTAINER DOS CARDS LADO A LADO -->
+            <div class="container-jogos">
+                <!-- JOGO 1 - SALVE O SAPO -->
+                <div class="card-jogo-scratch">
+                    <h3>🐸 Salve o Sapo!</h3>
+                    <p>Impeça o fantasmas de pegar o sapo Godofredo!</p>
+                    <button class="botao-jogar" onclick="abrirJogo('jogoContainer1')">▶️ Jogar Agora</button>
+                </div>
+
+                <!-- JOGO 2 - PINGUE-PONGUE -->
+                <div class="card-jogo-scratch">
+                    <h3>🏓 Footbag!</h3>
+                    <p>Jogue uma partida de Footbag contra o computador!</p>
+                    <button class="botao-jogar" onclick="abrirJogo('jogoContainer2')">▶️ Jogar Agora</button>
+                </div>
+            </div>
+
+            <!-- CONTAINERS DOS IFRAMES -->
+            <div class="containers-iframe">
+                <!-- CONTAINER DO JOGO 1 -->
+                <div id="jogoContainer1" class="container-jogo">
+                    <iframe src="https://scratch.mit.edu/projects/1238726024/embed" allowtransparency="true" width="100%" height="402" frameborder="0" scrolling="no" allowfullscreen class="iframe-jogo"></iframe>
+                    <br>
+                    <button class="botao-fechar" onclick="fecharJogo('jogoContainer1')">❌ Fechar Jogo</button>
+                </div>
+
+                <!-- CONTAINER DO JOGO 2 -->
+                <div id="jogoContainer2" class="container-jogo">
+                    <iframe src="https://scratch.mit.edu/projects/1240580507/embed" allowtransparency="true" width="100%" height="402" frameborder="0" scrolling="no" allowfullscreen class="iframe-jogo"></iframe>
+                    <br>
+                    <button class="botao-fechar" onclick="fecharJogo('jogoContainer2')">❌ Fechar Jogo</button>
+                </div>
+            </div>
+
+            <!-- SEÇÃO DE APRENDIZADO -->
+            <section class="explicacao-final">
+                <div class="texto-destaque">
+                    <h2>O Que Estes Jogos Ensinaram?</h2>
+                    <p>Através dos <strong>"Mini-Games"</strong>, os alunos aprendem conceitos fundamentais de programação como <strong>variáveis, loops, condicionais e eventos</strong>. 
+                    Cada clique no fantasma representa uma ação no código, mostrando na prática como a lógica de programação funciona de forma <strong>visual e interativa</strong>.</p>
+                </div>
+            </section>
+    </main> 
+
+     <!--Bootstrap js-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+       <!--Para mudar o tema-->
+       <script src="../js/tema.js"></script>
+       <!--Chuva de bloquinhos do scratch-->
+        <script src="../js/chuvinha.js"></script>
+        <!--Gatinho seguindo o cursor-->
+        <script src="../js/gatinho.js"></script>
+     
+
+        <!--Para os Containers-->
+    <script>
+        function abrirJogo(containerId) {
+            document.getElementById(containerId).style.display = 'block';
+        }
+
+        function fecharJogo(containerId) {
+            document.getElementById(containerId).style.display = 'none';
+        }
+    </script>
+
+    <footer class="footer-custom">
+        <p>&copy; 2025 Projeto de Extensão. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
